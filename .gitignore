@@ -1,0 +1,59 @@
+# Local installers / large non-source binaries
+Obsidian-1.14.4.exe
+*.exe
+*.msi
+
+# Planetary raw data & large scientific rasters
+data/raw/
+data/interim/
+*.tif
+*.tiff
+*.img
+*.cub
+*.hdf5
+*.h5
+*.nc
+*.zarr/
+*.bsp
+*.tls
+*.tpc
+
+# 3D scenes & renders
+*.blend
+*.blend1
+*.usd
+*.usda
+*.usdc
+*.uasset
+
+# ML / RL checkpoints & exports
+checkpoints/
+runs/
+*.pt
+*.pth
+*.onnx
+*.zip
+!references/*.zip
+
+# Python / testing / tooling
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+dist/
+build/
+*.egg-info/
+
+# Environment & IDE / OS files
+.env
+.env.*
+!.env.example
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
