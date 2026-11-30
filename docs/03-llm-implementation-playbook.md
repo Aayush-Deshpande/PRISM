@@ -14,7 +14,8 @@
 
 ## Step-by-Step Build Plan
 
-### Phase 0 — Package Setup, Core Schemas & Data Inventory *(Start Here)*
+### Phase 0 — Package Setup, Core Schemas & Data Inventory _(Start Here)_
+
 1. **Scaffold Python Project:** Create `pyproject.toml` (`src/prism/` layout), `.env.example`, and `pytest` / `ruff` / `mypy` config. Keep heavy optional packages (`bpy`, `isis3`, `asp`, `pybullet`, `torch` CUDA) in optional extras so core logic and unit tests install cleanly anywhere.
 2. **Define Core Domain Models (`src/prism/core/`):** Build typed Pydantic/dataclass contracts for:
    - `DatasetInventoryItem` & `CoverageMap`
@@ -30,6 +31,7 @@
 ---
 
 ### Phase 1 — Polar Geospatial Substrate (`80°S–90°S` + `75°S–80°S` Buffer)
+
 1. **Coordinate Engine:** Implement South Polar Stereographic transforms (`GDAL` / `Rasterio`), verified with round-trip `(lat, lon) <-> (x, y)` tests right at the `-90°` pole.
 2. **Nested Elevation & Interpolation Masks:** Align `20 m`, `10 m`, and `5 m` LOLA layers with explicit uncertainty and interpolation masks (tracking the `~90%` interpolated caveat), plus supplemental `5 m` SfS and `1–4 m` NAC/OHRC overlays with swath coverage masks.
 3. **Causal Environment Pipeline (`src/prism/environment/`):** Compute `Terrain -> Illumination (SPICE + libration shadows) -> Thermal -> Hazard -> Traversability` with upstream lineage tracked per layer.
@@ -39,6 +41,7 @@
 ---
 
 ### Phase 2 — Polarimetric Ice Proof & Rock Rejection (`SCIENCE`)
+
 1. **Calibrated DFSAR L+S Processing (`src/prism/science/`):**
    - Implement `CPR / DOP` strictly as a **candidate screening filter** (never emitting ice probability on its own).
    - Implement polarimetric decompositions: **m-χ**, **Yamaguchi**, **Freeman–Durden**, and **Cloude–Pottier**.
@@ -54,6 +57,7 @@
 ---
 
 ### Phase 3 — Mission Planning & Independent Digital Twin Validation
+
 1. **Planning & Packaging (`src/prism/planning/`):** Implement landing-site scoring, a **`NetworkX` `A*` baseline** route synthesizer under `MissionConstraints`, and the **`MissionIntelligencePackage`** bundler.
 2. **Headless Digital Twin (`src/prism/digital_twin/`):** Build fast `NumPy` / `SciPy` (optional `PyBullet`) models for regolith slip/sinkage, solar charging, thermal balance, Earth line-of-sight comms, and hazards.
 3. **RL Rehearsal & Verdict Engine (`src/prism/rehearsal/`):** Wrap the twin in **`Gymnasium`**, train/validate **`Stable-Baselines3` `PPO`** warm-started from `A*` using **Curriculum Learning** and **Domain Randomization**, and emit **`APPROVE` | `REVISE` | `REJECT`** + **Max Safe Dwell** without sharing mutable shortcuts with `planning/`.
@@ -63,6 +67,7 @@
 ---
 
 ### Phase 4 — API Serving, Model Export & 3D Twin Visualization
+
 1. **FastAPI + ONNX (`src/prism/api/`):** Expose endpoints for querying polar tiles, running confidence inference, inspecting Mission Intelligence Packages, and launching twin validations.
 2. **3D Visualization (`src/prism/visualization/`):** Export terrains, hazards, confidence surfaces, and validated paths via `Open3D`, `Blender` / `BlenderGIS` / `Geometry Nodes`, and `USD` for **Scientific**, **Interactive**, and **Cinematic** exploration—completely decoupled from RL training speed.
 3. **Docker Packaging:** Provide a reproducible `Dockerfile` for headless science and simulation workloads.
@@ -71,14 +76,14 @@
 
 ## Common Traps to Avoid (Checklist for Humans & LLMs)
 
-| Never Do This | Do This Instead |
-| --- | --- |
-| Treat `CPR / DOP` spikes as proven ice | Restrict `CPR / DOP` to candidate screening; require all 4 rejection gates |
-| Output binary `ice / not-ice` maps | Emit `0–1` confidence + depth class + uncertainty bounds + provenance |
-| Trust `5 m` LOLA slopes blindly | Check LOLA uncertainty & point-density masks (`~90%` interpolated caveat) |
-| Copy Slide 5's illustrative `80–90 m` label | Follow Slide 4's `Top ~5 m` DFSAR L/S sounding envelope |
-| Describe `OHRC` as hyperspectral | Use `OHRC` for high-res panchromatic optical/stereo; add `IIRS` separately if needed |
-| Run RL inside Blender or Unreal | Run thousands of RL rollouts in headless `NumPy`/`SciPy`; export `USD` for visuals |
-| Let the Digital Twin plan its own routes | Enforce `Validates — Does Not Generate`; keep `planning/` and `rehearsal/` isolated |
-| Build for one crater and ignore the pole | Anchor on continuous `80°S–90°S` South Polar Stereographic coordinates |
-| Mix real data and simulated assumptions silently | Tag every output: *Built on supplied data*, *Demonstrated on assumed inputs*, or *Simulated* |
+| Never Do This                                    | Do This Instead                                                                              |
+| ------------------------------------------------ | -------------------------------------------------------------------------------------------- |
+| Treat `CPR / DOP` spikes as proven ice           | Restrict `CPR / DOP` to candidate screening; require all 4 rejection gates                   |
+| Output binary `ice / not-ice` maps               | Emit `0–1` confidence + depth class + uncertainty bounds + provenance                        |
+| Trust `5 m` LOLA slopes blindly                  | Check LOLA uncertainty & point-density masks (`~90%` interpolated caveat)                    |
+| Copy Slide 5's illustrative `80–90 m` label      | Follow Slide 4's `Top ~5 m` DFSAR L/S sounding envelope                                      |
+| Describe `OHRC` as hyperspectral                 | Use `OHRC` for high-res panchromatic optical/stereo; add `IIRS` separately if needed         |
+| Run RL inside Blender or Unreal                  | Run thousands of RL rollouts in headless `NumPy`/`SciPy`; export `USD` for visuals           |
+| Let the Digital Twin plan its own routes         | Enforce `Validates — Does Not Generate`; keep `planning/` and `rehearsal/` isolated          |
+| Build for one crater and ignore the pole         | Anchor on continuous `80°S–90°S` South Polar Stereographic coordinates                       |
+| Mix real data and simulated assumptions silently | Tag every output: _Built on supplied data_, _Demonstrated on assumed inputs_, or _Simulated_ |
