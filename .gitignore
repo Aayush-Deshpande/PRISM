@@ -1,60 +1,55 @@
-# Local installers / large non-source binaries
-Obsidian-1.14.4.exe
-*.exe
-*.msi
-
-# Planetary raw data & large scientific rasters
-data/raw/
-data/interim/
-*.tif
-*.tiff
-*.img
-*.cub
-*.hdf5
-*.h5
-*.nc
-*.zarr/
-*.bsp
-*.tls
-*.tpc
-
-# 3D scenes & renders
-*.blend
-*.blend1
-*.usd
-*.usda
-*.usdc
-*.uasset
-
-# ML / RL checkpoints & exports
-checkpoints/
-runs/
-*.pt
-*.pth
-*.onnx
-*.zip
-!references/*.zip
-
-# Python / testing / tooling
+# Python & virtual environments
+.venv/
+venv/
 __pycache__/
 *.py[cod]
 *$py.class
-.venv/
-venv/
-env/
-.pytest_cache/
-.mypy_cache/
-.ruff_cache/
-dist/
-build/
 *.egg-info/
+.pytest_cache/
 
-# Environment & IDE / OS files
-.env
-.env.*
-!.env.example
-.idea/
-.vscode/
+# Large raw & processed lunar datasets (regenerable via prism-faustini/scripts/)
+prism-faustini/data/raw/**/*
+!prism-faustini/data/raw/**/README*.md
+prism-faustini/data/processed/**/*
+prism-faustini/faustini_map_pack/
+*.img
+*.tif
+*.tiff
+*.jp2
+*.tab
+*.xyzi
+*.part
+*.tmp
+
+# Heavy Blender scene files (regenerable via prism-faustini/scripts/06*.py) & unused duplicate texture
+*.blend
+*.blend1
+prism-faustini/assets/pbr/
+prism-faustini/assets/pbr/moon_01/moon_01_diff_4k.png
+prism-faustini/renders/stills/_dbg_*.png
+prism-faustini/renders/stills/_chk_*.png
+
+# Heavy duplicate/reference archives kept locally on disk (too large for fast pushes)
+assets/presentations/
+assets/slides/Untitled design.zip
+*.zip
+Structured/08-References-and-Supporting-Documents/Papers/*.pdf
+references/*.pptx
+
+# OS & editor files
 .DS_Store
 Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+
+# Superseded draft renders (regenerable via scripts/06b..06e)
+prism-faustini/renders/stills/hero_*.png
+prism-faustini/renders/stills/now_01_*.png
+prism-faustini/renders/stills/now_02_*.png
+prism-faustini/renders/stills/now_03_*.png
+prism-faustini/renders/stills/now_04_*.png
+prism-faustini/renders/stills/photoreal_*.png
+prism-faustini/renders/stills/fractal_*.png
 

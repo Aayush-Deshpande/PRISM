@@ -1,0 +1,269 @@
+{
+  "schema_version": 1,
+  "updated_utc": "2026-12-24T05:22:42.855072Z",
+  "total_files": 29,
+  "total_bytes": 14646916386,
+  "files": [
+    {
+      "dataset": "dfsar_isro",
+      "filename": "ch2_sar_ndxl_20250630mpcpspeast_d_fp_xxx.zip",
+      "source_url": "https://data.issdc.gov.in/ch2/data/POST_OD/isda_archive/ch2_bundle/cho_bundle/nop/sar_collection/data/derived/20250630/ch2_sar_ndxl_20250630mpcpspeast_d_fp_xxx.zip",
+      "local_path": "data/raw/dfsar_isro/ch2_sar_ndxl_20250630mpcpspeast_d_fp_xxx.zip",
+      "size_bytes": 582385812,
+      "sha256": "02823d0cd4fbb70b636fb67ffa58ed2021aa52487dae7bd8fd3598b4527a522a",
+      "downloaded_utc": "2026-12-23T08:19:06.373642Z"
+    },
+    {
+      "dataset": "dfsar_isro",
+      "filename": "ch2_sar_ndxl_20250630mpcpspwest_d_fp_xxx.zip",
+      "source_url": "https://data.issdc.gov.in/ch2/data/POST_OD/isda_archive/ch2_bundle/cho_bundle/nop/sar_collection/data/derived/20250630/ch2_sar_ndxl_20250630mpcpspwest_d_fp_xxx.zip",
+      "local_path": "data/raw/dfsar_isro/ch2_sar_ndxl_20250630mpcpspwest_d_fp_xxx.zip",
+      "size_bytes": 3591588762,
+      "sha256": "3a0cd5bfecfb65d1c2f585a036e8a7c2654b3e52bafa0b3256c4f7e0bed4298a",
+      "downloaded_utc": "2026-12-23T08:34:14.152426Z"
+    },
+    {
+      "dataset": "dfsar_isro",
+      "filename": "ch2_sar_ndxl_20250630my4rspeast_d_fp_xxx.zip",
+      "source_url": "https://data.issdc.gov.in/ch2/data/POST_OD/isda_archive/ch2_bundle/cho_bundle/nop/sar_collection/data/derived/20250630/ch2_sar_ndxl_20250630my4rspeast_d_fp_xxx.zip",
+      "local_path": "data/raw/dfsar_isro/ch2_sar_ndxl_20250630my4rspeast_d_fp_xxx.zip",
+      "size_bytes": 798568416,
+      "sha256": "d2defcab0c5ad043ba3a376d5a61fa4e2e786edbe974fd7d4f53ce59aa953ba6",
+      "downloaded_utc": "2026-12-23T08:20:20.375048Z"
+    },
+    {
+      "dataset": "dfsar_isro",
+      "filename": "ch2_sar_ndxl_20250630my4rspwest_d_fp_xxx.zip",
+      "source_url": "https://data.issdc.gov.in/ch2/data/POST_OD/isda_archive/ch2_bundle/cho_bundle/nop/sar_collection/data/derived/20250630/ch2_sar_ndxl_20250630my4rspwest_d_fp_xxx.zip",
+      "local_path": "data/raw/dfsar_isro/ch2_sar_ndxl_20250630my4rspwest_d_fp_xxx.zip",
+      "size_bytes": 4917455840,
+      "sha256": "35d0623f7bb7e6e77981f200c3df1b1e1936815f6402ce677bd81f780f83502f",
+      "downloaded_utc": "2026-12-24T04:08:10.445244Z"
+    },
+    {
+      "dataset": "diviner_gdr_l3",
+      "filename": "dgdr_tbol_avg_pols_20160111d_240_img.img",
+      "source_url": "https://pds-geosciences.wustl.edu/lro/urn-nasa-pds-lro_diviner_derived1/data_derived_gdr_l3/2016/polar/img/dgdr_tbol_avg_pols_20160111d_240_img.img",
+      "local_path": "data/raw/diviner_pds/gdr_l3/dgdr_tbol_avg_pols_20160111d_240_img.img",
+      "size_bytes": 29062688,
+      "sha256": "c1951055a57a65d1d4f4fdd68a7559dc3f5892796fc3badd4e255ebf02fc4251",
+      "downloaded_utc": "2026-12-24T05:18:41.627849Z"
+    },
+    {
+      "dataset": "diviner_gdr_l3",
+      "filename": "dgdr_tbol_avg_pols_20160111d_240_img.lbl",
+      "source_url": "https://pds-geosciences.wustl.edu/lro/urn-nasa-pds-lro_diviner_derived1/data_derived_gdr_l3/2016/polar/img/dgdr_tbol_avg_pols_20160111d_240_img.lbl",
+      "local_path": "data/raw/diviner_pds/gdr_l3/dgdr_tbol_avg_pols_20160111d_240_img.lbl",
+      "size_bytes": 4346,
+      "sha256": "387a75b1795c1ff0cc72738a229b4763a4953dbe72ac6737f695f550260faea4",
+      "downloaded_utc": "2026-12-24T05:17:23.921795Z"
+    },
+    {
+      "dataset": "diviner_gdr_l3",
+      "filename": "dgdr_tbol_avg_pols_20160111d_240_img.xml",
+      "source_url": "https://pds-geosciences.wustl.edu/lro/urn-nasa-pds-lro_diviner_derived1/data_derived_gdr_l3/2016/polar/img/dgdr_tbol_avg_pols_20160111d_240_img.xml",
+      "local_path": "data/raw/diviner_pds/gdr_l3/dgdr_tbol_avg_pols_20160111d_240_img.xml",
+      "size_bytes": 11466,
+      "sha256": "f49c35f584b1acc8d5891db0b6136ff2d7fe12e6c20ca0aee4442727c7e0550d",
+      "downloaded_utc": "2026-12-24T05:17:27.962152Z"
+    },
+    {
+      "dataset": "diviner_gdr_l3",
+      "filename": "dgdr_tbol_avg_pols_20160416n_240_img.img",
+      "source_url": "https://pds-geosciences.wustl.edu/lro/urn-nasa-pds-lro_diviner_derived1/data_derived_gdr_l3/2016/polar/img/dgdr_tbol_avg_pols_20160416n_240_img.img",
+      "local_path": "data/raw/diviner_pds/gdr_l3/dgdr_tbol_avg_pols_20160416n_240_img.img",
+      "size_bytes": 29062688,
+      "sha256": "d73f4eccca30c4d26416e405d65d5e03cb51003f945f5df42d5cfe9e7f9e4fbf",
+      "downloaded_utc": "2026-12-24T05:19:49.943744Z"
+    },
+    {
+      "dataset": "diviner_gdr_l3",
+      "filename": "dgdr_tbol_avg_pols_20160416n_240_img.lbl",
+      "source_url": "https://pds-geosciences.wustl.edu/lro/urn-nasa-pds-lro_diviner_derived1/data_derived_gdr_l3/2016/polar/img/dgdr_tbol_avg_pols_20160416n_240_img.lbl",
+      "local_path": "data/raw/diviner_pds/gdr_l3/dgdr_tbol_avg_pols_20160416n_240_img.lbl",
+      "size_bytes": 4374,
+      "sha256": "c952fd818d75f58f2f94ba6501e10a33156f3c09732b8c3e7f7b0146ce1941c4",
+      "downloaded_utc": "2026-12-24T05:18:43.996802Z"
+    },
+    {
+      "dataset": "diviner_gdr_l3",
+      "filename": "dgdr_tbol_avg_pols_20160416n_240_img.xml",
+      "source_url": "https://pds-geosciences.wustl.edu/lro/urn-nasa-pds-lro_diviner_derived1/data_derived_gdr_l3/2016/polar/img/dgdr_tbol_avg_pols_20160416n_240_img.xml",
+      "local_path": "data/raw/diviner_pds/gdr_l3/dgdr_tbol_avg_pols_20160416n_240_img.xml",
+      "size_bytes": 11466,
+      "sha256": "5cc8692098ad02fdd318069091e5a2b4d1c4f0d08b7129ce35ad3d6a0cecd2e8",
+      "downloaded_utc": "2026-12-24T05:18:46.402822Z"
+    },
+    {
+      "dataset": "diviner_gdr_l3",
+      "filename": "dgdr_tbol_avg_pols_20160623n_240_img.img",
+      "source_url": "https://pds-geosciences.wustl.edu/lro/urn-nasa-pds-lro_diviner_derived1/data_derived_gdr_l3/2016/polar/img/dgdr_tbol_avg_pols_20160623n_240_img.img",
+      "local_path": "data/raw/diviner_pds/gdr_l3/dgdr_tbol_avg_pols_20160623n_240_img.img",
+      "size_bytes": 29062688,
+      "sha256": "4ad360b8561d94b951847c561752bf2f2369dc38d21b9ff067a4998765d76db0",
+      "downloaded_utc": "2026-12-24T05:20:42.740624Z"
+    },
+    {
+      "dataset": "diviner_gdr_l3",
+      "filename": "dgdr_tbol_avg_pols_20160623n_240_img.lbl",
+      "source_url": "https://pds-geosciences.wustl.edu/lro/urn-nasa-pds-lro_diviner_derived1/data_derived_gdr_l3/2016/polar/img/dgdr_tbol_avg_pols_20160623n_240_img.lbl",
+      "local_path": "data/raw/diviner_pds/gdr_l3/dgdr_tbol_avg_pols_20160623n_240_img.lbl",
+      "size_bytes": 4374,
+      "sha256": "ffd0206280330688ff05c7120eeec4b1151d3a1940efa2ac278bee64e45443ab",
+      "downloaded_utc": "2026-12-24T05:19:52.585570Z"
+    },
+    {
+      "dataset": "diviner_gdr_l3",
+      "filename": "dgdr_tbol_avg_pols_20160623n_240_img.xml",
+      "source_url": "https://pds-geosciences.wustl.edu/lro/urn-nasa-pds-lro_diviner_derived1/data_derived_gdr_l3/2016/polar/img/dgdr_tbol_avg_pols_20160623n_240_img.xml",
+      "local_path": "data/raw/diviner_pds/gdr_l3/dgdr_tbol_avg_pols_20160623n_240_img.xml",
+      "size_bytes": 11466,
+      "sha256": "16eb7b01a8a4777d6be8a4724f410a4c8fc192b92dedc2d645783dacf49964b3",
+      "downloaded_utc": "2026-12-24T05:19:55.013744Z"
+    },
+    {
+      "dataset": "diviner_gdr_l3",
+      "filename": "dgdr_tbol_avg_pols_20160926d_240_img.img",
+      "source_url": "https://pds-geosciences.wustl.edu/lro/urn-nasa-pds-lro_diviner_derived1/data_derived_gdr_l3/2016/polar/img/dgdr_tbol_avg_pols_20160926d_240_img.img",
+      "local_path": "data/raw/diviner_pds/gdr_l3/dgdr_tbol_avg_pols_20160926d_240_img.img",
+      "size_bytes": 29062688,
+      "sha256": "6ba13799714e5fe7d1001e55a5de468b2200359d47e3ef447f7e3b2955ba2ec8",
+      "downloaded_utc": "2026-12-24T05:22:33.171176Z"
+    },
+    {
+      "dataset": "diviner_gdr_l3",
+      "filename": "dgdr_tbol_avg_pols_20160926d_240_img.lbl",
+      "source_url": "https://pds-geosciences.wustl.edu/lro/urn-nasa-pds-lro_diviner_derived1/data_derived_gdr_l3/2016/polar/img/dgdr_tbol_avg_pols_20160926d_240_img.lbl",
+      "local_path": "data/raw/diviner_pds/gdr_l3/dgdr_tbol_avg_pols_20160926d_240_img.lbl",
+      "size_bytes": 4361,
+      "sha256": "3f0a889fc4e31fbc4f0e0ba073e227080d6d1c405742bfd34798c3269c1404a3",
+      "downloaded_utc": "2026-12-24T05:20:45.308498Z"
+    },
+    {
+      "dataset": "diviner_gdr_l3",
+      "filename": "dgdr_tbol_avg_pols_20160926d_240_img.xml",
+      "source_url": "https://pds-geosciences.wustl.edu/lro/urn-nasa-pds-lro_diviner_derived1/data_derived_gdr_l3/2016/polar/img/dgdr_tbol_avg_pols_20160926d_240_img.xml",
+      "local_path": "data/raw/diviner_pds/gdr_l3/dgdr_tbol_avg_pols_20160926d_240_img.xml",
+      "size_bytes": 11466,
+      "sha256": "e50ec41d1e439a578dfcf19f3a88f592c6e821c0de0df0099b57d65f2243c5eb",
+      "downloaded_utc": "2026-12-24T05:20:48.374079Z"
+    },
+    {
+      "dataset": "diviner_prp",
+      "filename": "dlre_prp_south.lbl",
+      "source_url": "https://pds-geosciences.wustl.edu/lro/urn-nasa-pds-lro_diviner_derived1/data_derived_prp/dlre_prp_south.lbl",
+      "local_path": "data/raw/diviner_pds/prp/dlre_prp_south.lbl",
+      "size_bytes": 2167,
+      "sha256": "6bb8d7fbdb6450608a163ffbc1871739e0e23e2dcd153b22424cc18456e364c7",
+      "downloaded_utc": "2026-12-24T05:07:17.989690Z"
+    },
+    {
+      "dataset": "diviner_prp",
+      "filename": "dlre_prp_south.tab",
+      "source_url": "https://pds-geosciences.wustl.edu/lro/urn-nasa-pds-lro_diviner_derived1/data_derived_prp/dlre_prp_south.tab",
+      "local_path": "data/raw/diviner_pds/prp/dlre_prp_south.tab",
+      "size_bytes": 604800210,
+      "sha256": "393deaa5d8925d45bb2ed608f937a824f5eae029c2558aad1d2da8206b83a62d",
+      "downloaded_utc": "2026-12-24T05:17:20.029514Z"
+    },
+    {
+      "dataset": "diviner_prp",
+      "filename": "dlre_prp_south.xml",
+      "source_url": "https://pds-geosciences.wustl.edu/lro/urn-nasa-pds-lro_diviner_derived1/data_derived_prp/dlre_prp_south.xml",
+      "local_path": "data/raw/diviner_pds/prp/dlre_prp_south.xml",
+      "size_bytes": 14561,
+      "sha256": "24a7bba837bbf013f59dc657a8766b6c4d1d06c0d4eea35a5f497908b17beece",
+      "downloaded_utc": "2026-12-24T05:07:20.333879Z"
+    },
+    {
+      "dataset": "lola_pds",
+      "filename": "ldem_80s_20m.img",
+      "source_url": "https://pds-geosciences.wustl.edu/lro/lro-l-lola-3-rdr-v1/lrolol_1xxx/data/lola_gdr/polar/img/ldem_80s_20m.img",
+      "local_path": "data/raw/lola_pds/ldem_80s_20m.img",
+      "size_bytes": 1848320000,
+      "sha256": "db44c3b2444acff1af528301c8a6988934b490249aceff0ac55668bdf3eab365",
+      "downloaded_utc": "2026-12-24T05:07:15.393352Z"
+    },
+    {
+      "dataset": "lola_pds",
+      "filename": "ldem_80s_20m.lbl",
+      "source_url": "https://pds-geosciences.wustl.edu/lro/lro-l-lola-3-rdr-v1/lrolol_1xxx/data/lola_gdr/polar/img/ldem_80s_20m.lbl",
+      "local_path": "data/raw/lola_pds/ldem_80s_20m.lbl",
+      "size_bytes": 4993,
+      "sha256": "0793611cde045e6f8eec1365b2500084522fdc6d515ec30b5ab2427de62a6624",
+      "downloaded_utc": "2026-12-24T03:55:18.594929Z"
+    },
+    {
+      "dataset": "lola_pds",
+      "filename": "ldem_85s_10m.img",
+      "source_url": "https://pds-geosciences.wustl.edu/lro/lro-l-lola-3-rdr-v1/lrolol_1xxx/data/lola_gdr/polar/img/ldem_85s_10m.img",
+      "local_path": "data/raw/lola_pds/ldem_85s_10m.img",
+      "size_bytes": 1840545792,
+      "sha256": "6f5f9832ec6e2080ea532ddc8504656746780a89a7228cba943aa81f5862c3d1",
+      "downloaded_utc": "2026-12-24T03:55:18.132075Z"
+    },
+    {
+      "dataset": "lola_pds",
+      "filename": "ldem_85s_10m.lbl",
+      "source_url": "https://pds-geosciences.wustl.edu/lro/lro-l-lola-3-rdr-v1/lrolol_1xxx/data/lola_gdr/polar/img/ldem_85s_10m.lbl",
+      "local_path": "data/raw/lola_pds/ldem_85s_10m.lbl",
+      "size_bytes": 4993,
+      "sha256": "ff9ed895d6e3dc11fdfe0daba431faf6bf3252cf09140989cdaf4dda582575db",
+      "downloaded_utc": "2026-12-24T03:55:16.407029Z"
+    },
+    {
+      "dataset": "lola_pgda_lm7",
+      "filename": "LM7_final_adj.xyzi",
+      "source_url": "https://pgda.gsfc.nasa.gov/data/LOLA_5mpp/LM7/LM7_final_adj.xyzi",
+      "local_path": "data/raw/lola_pgda_lm7/LM7_final_adj.xyzi",
+      "size_bytes": 26742464,
+      "sha256": "033dcc8a9e05876139441a54e977ba6ee42cfa85e827eb5a2d9b79f9dc9bdbec",
+      "downloaded_utc": "2026-12-24T03:55:16.132476Z"
+    },
+    {
+      "dataset": "lola_pgda_lm7",
+      "filename": "LM7_final_adj_5mpp_ldec.tif",
+      "source_url": "https://pgda.gsfc.nasa.gov/data/LOLA_5mpp/LM7/LM7_final_adj_5mpp_ldec.tif",
+      "local_path": "data/raw/lola_pgda_lm7/LM7_final_adj_5mpp_ldec.tif",
+      "size_bytes": 64033615,
+      "sha256": "3421f3f9cfb60f7db0aafa013f6f76857625899e60440234eea059622dedfc17",
+      "downloaded_utc": "2026-12-24T03:55:15.757693Z"
+    },
+    {
+      "dataset": "lola_pgda_lm7",
+      "filename": "LM7_final_adj_5mpp_slp.tif",
+      "source_url": "https://pgda.gsfc.nasa.gov/data/LOLA_5mpp/LM7/LM7_final_adj_5mpp_slp.tif",
+      "local_path": "data/raw/lola_pgda_lm7/LM7_final_adj_5mpp_slp.tif",
+      "size_bytes": 64033647,
+      "sha256": "e226aa0fb106c1a1fbd938b072047cb85d7dd74ae1974a93c47b9758ca800949",
+      "downloaded_utc": "2026-12-24T03:55:14.548843Z"
+    },
+    {
+      "dataset": "lola_pgda_lm7",
+      "filename": "LM7_final_adj_5mpp_slperr.tif",
+      "source_url": "https://pgda.gsfc.nasa.gov/data/LOLA_5mpp/LM7/LM7_final_adj_5mpp_slperr.tif",
+      "local_path": "data/raw/lola_pgda_lm7/LM7_final_adj_5mpp_slperr.tif",
+      "size_bytes": 64033683,
+      "sha256": "0a6c24b9ce9675bed1a4c980f2221f0fd0f78380b949879034b574b32e25ad79",
+      "downloaded_utc": "2026-12-24T03:55:15.215440Z"
+    },
+    {
+      "dataset": "lola_pgda_lm7",
+      "filename": "LM7_final_adj_5mpp_surf.tif",
+      "source_url": "https://pgda.gsfc.nasa.gov/data/LOLA_5mpp/LM7/LM7_final_adj_5mpp_surf.tif",
+      "local_path": "data/raw/lola_pgda_lm7/LM7_final_adj_5mpp_surf.tif",
+      "size_bytes": 64033675,
+      "sha256": "00930f9d110d5477b6d38349eb544ec35d0bb802035113a0894479c317d29023",
+      "downloaded_utc": "2026-12-24T03:55:14.153083Z"
+    },
+    {
+      "dataset": "lola_pgda_lm7",
+      "filename": "LM7_final_adj_5mpp_toterr.tif",
+      "source_url": "https://pgda.gsfc.nasa.gov/data/LOLA_5mpp/LM7/LM7_final_adj_5mpp_toterr.tif",
+      "local_path": "data/raw/lola_pgda_lm7/LM7_final_adj_5mpp_toterr.tif",
+      "size_bytes": 64033685,
+      "sha256": "ebed94c7baaa4b51c45a5bf6e101098cd07e0928bb1cc2e683330d8487fc353a",
+      "downloaded_utc": "2026-12-24T03:55:14.875085Z"
+    }
+  ]
+}

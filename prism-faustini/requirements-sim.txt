@@ -1,0 +1,18 @@
+# PRISM-Faustini Phase 1B–5 Simulation, 3D Baking, RL & API Dependencies
+# Documented per PRISM Master Specification Section 7.3 (do not install until Phase 1B+).
+
+# Phase 1B: Offline Map Baker & 3D Mesh Export
+trimesh
+pygltflib
+open3d
+
+# Phase 3–5: Lunar Physics Simulator, RL Policy & A* Baseline
+gymnasium
+stable-baselines3
+torch
+networkx
+
+# Phase 5: Inference & Live Telemetry API (Oracle Cloud ARM CPU)
+onnxruntime
+fastapi
+uvicorn
